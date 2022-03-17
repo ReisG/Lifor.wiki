@@ -8,9 +8,11 @@ Basically, that is your daily schedule that would inform you:
 
 You don't have to count time by yourself anymore. Lifor will count time for you.
 
+
 ## What devises would it work on?
 We plan to make Lifor as an Android application powered with Python (Kivy framework). We plan to give it a beautiful graphic interface.\
 Now, to make main mechanism work properly, we are making a console version.
+
 
 ## How can I use Lifor?
 ### On current moment
@@ -20,11 +22,11 @@ Now, to make main mechanism work properly, we are making a console version.
 
 You have to enter time in seconds (from begining of day)\
 Example:
-'''Python
+```Python
     Math classes$#$28800$#$30600       # 8:00 - 8:30
     English classes$#$30600$#$32400    # 8:30 - 9:00
     ...
-'''
+```
 
 ### How you will use it in feature
 
