@@ -4,7 +4,8 @@
 Lifor is an Android application powered with Python (Kivy framework) that would help you to organize your time.\
 Basically, that is your daily schedule that would inform you:
 - how many time is there for an activity to begin
-- and how many time is there until an activity ends\
+- and how many time is there until an activity ends
+
 You don't have to count time by yourself anymore. Lifor will count time for you.
 
 ## Our team
