@@ -22,9 +22,9 @@ Now, to make main mechanism work properly, we are making a console version.
 
 You have to enter time in seconds (from begining of day)\
 Example:
-```Python
-    Math classes$#$28800$#$30600       # 8:00 - 8:30
-    English classes$#$30600$#$32400    # 8:30 - 9:00
+```
+    Math classes$#$28800$#$30600       // 8:00 - 8:30
+    English classes$#$30600$#$32400    // 8:30 - 9:00
     ...
 ```
 
