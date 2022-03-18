@@ -11,7 +11,7 @@ You don't have to count time by yourself anymore. Lifor will count time for you.
 
 ## What devises would it work on?
 We plan to make Lifor as an Android application powered with Python (Kivy framework). We plan to give it a beautiful graphical interface.\
-Now, to make main mechanism work properly, we are making a console version.
+Now, to make main mechanism work properly, we are making a console version for Windows, Linux and MacOs with Python installed.
 
 
 ## How can I use Lifor?
