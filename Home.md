@@ -30,7 +30,7 @@ English classes$#$30600$#$32400    // 8:30 - 9:00
 ...
 ```
 
-### How you will use it in future
+### It in future
 
 
 ## Our team
