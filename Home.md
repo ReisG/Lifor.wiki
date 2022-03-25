@@ -19,14 +19,14 @@ Now, to make main mechanism work properly, we are making a console version for W
 1. You need to clone a repository to your devise.
 2. Go to Lifor/.data and fill database for each day in conformity with format
 ```
-EventName;StartTime;EndTime
+EventName1$#$StartTime$#$EndTime
 ```
 
 You have to enter time in seconds (from begining of day)\
 Example:
 ```
-Math classes;28800;30600       // 8:00 - 8:30
-English classes;30600;32400    // 8:30 - 9:00
+Math classes$#$28800$#$30600       // 8:00 - 8:30
+English classes$#$30600$#$32400    // 8:30 - 9:00
 ...
 ```
 
