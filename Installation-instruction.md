@@ -1,9 +1,9 @@
 # Console Versions
-## Installing app on Windows, MacOs, Linux
+## Setting app on Windows, MacOs, Linux
 
-## Installing app on Android
+## Setting app on Android
 
-## Setting database for console versions
+## Adding database for console versions
 
 There is few simple steps to set you daily schedule in application database:
 1. Create a file named `make_schedule.py` with code represented down here
