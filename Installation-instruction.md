@@ -1,7 +1,7 @@
 # Console Versions
-## Setting app on Windows, MacOs, Linux
+## Setting up app on Windows, MacOs, Linux
 
-## Setting app on Android
+## Setting up app on Android
 
 ## Adding database for console versions
 
