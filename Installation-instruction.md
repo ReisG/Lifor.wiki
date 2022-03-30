@@ -3,7 +3,7 @@
 
 ## Setting up app on Android
 
-## Adding database for console versions
+## Adding schedule database
 
 There is few simple steps to set you daily schedule in application database:
 1. Create a file named `make_schedule.py` with code represented down here
