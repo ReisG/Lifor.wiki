@@ -1,0 +1,49 @@
+# Console Versions
+## Installing app on Windows, MacOs, Linux
+
+## Installing app on Android
+
+## Setting database for console versions
+
+There is few simple steps to set you daily schedule in application database:
+1. Create a file named `make_schedule.py` with code represented down here
+
+```Python
+from shedlib.Time.Time import Time
+
+WEEK_DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+
+print(WEEK_DAYS[0][0:3])
+
+for i in range(7):
+   print(f"{WEEK_DAYS[i]}")
+   inp = input("Enter \"/make\" to create schedule of this day or \"/next\" to go to following day >>> ")
+
+   if inp == "/make":
+      with open(f".data/{WEEK_DAYS[i][0:3]}.shdl", "w") as day:
+         print("To finish schedule enter \"/next\"")
+
+         inp = input("Enter name of event or command >>> ")
+         event = ""    
+         while inp != "/next":
+            event = inp + "$#$"
+
+            inp = input("Enter start time in format hh:mm:ss >>> ")
+            start = Time()
+            start.set_in_hms_format(*list(map(int, inp.replace(" ", "").split(":"))))
+            event += str(start.get_seconds()) + "$#$"
+
+            inp = input("Enter end time in format hh:mm:ss >>> ")
+            end = Time()
+            end.set_in_hms_format(*list(map(int, inp.replace(" ", "").split(":"))))
+            event += str(end.get_seconds())
+
+            print(event, file=day)
+            
+            inp = input("Enter name of event or command >>> ")
+```
+
+2. Run this file.
+3. Follow instructions.
+
+Now you can run app with `main.py` file.
