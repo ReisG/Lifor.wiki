@@ -10,12 +10,12 @@ There is few simple steps to set you daily schedule in application database:
 
 ```Python
 from shedlib.Time.Time import Time
+from os import system
 
 WEEK_DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 
-print(WEEK_DAYS[0][0:3])
-
 for i in range(7):
+   system("cls||clear")
    print(f"{WEEK_DAYS[i]}")
    inp = input("Enter \"/make\" to create schedule of this day or \"/next\" to go to following day >>> ")
 
