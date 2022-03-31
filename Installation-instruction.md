@@ -1,12 +1,15 @@
 # Console Versions
+
+
 ## Setting up app on Windows, MacOs, Linux
 1. First, you need to download the latest version of our application. You can find it in Releases section on this repository.
 2. Extract archive in any trace you want.
 3. [Set your daily schedule](https://github.com/ReisG/Lifor/wiki/Installation-instruction#adding-schedule-database)
 4. Now you can use app by running `main.py` file.
 
-
 ## Setting up app on Android
+To use this app on Android you need to download QPython on your devise.
+
 
 ## Adding schedule database
 
