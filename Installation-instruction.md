@@ -30,13 +30,15 @@ from os import system
 
 WEEK_DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 
+datadir = '.data'
+
 for i in range(7):
    system("cls||clear")
    print(f"{WEEK_DAYS[i]}")
    inp = input("Enter \"/make\" to create schedule of this day or \"/next\" to go to following day >>> ")
 
    if inp == "/make":
-      with open(f".data/{WEEK_DAYS[i][0:3]}.shdl", "w") as day:
+      with open(f"{datadir}/{WEEK_DAYS[i][0:3]}.shdl", "w") as day:
          print("To finish schedule enter \"/next\"")
 
          inp = input("Enter name of event or command >>> ")
