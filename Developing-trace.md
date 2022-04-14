@@ -2,7 +2,7 @@
 > April 14, 2022\
 > [Issue](https://github.com/ReisG/Lifor/issues/16) about this
 
-Because of the [idea](Developing-trace#lifor-as-web-application) to make Lifor a web application, we need to change framework to simplify development.\
+Because of the [idea](https://github.com/ReisG/Lifor/issues/17) to make Lifor a web application, we need to change framework to simplify development.\
 So we are moving to Flutter framefork:
 - It's powerful. We can build more beautiful interface than on Kivy.
 - It's cross-platform. We can use our code not only on Windows, but on Linux, MacOs, Android and iOS.
@@ -15,8 +15,9 @@ It's planed to make Lifor a web application.
 
 ## Lifor as web application
 > April 3, 2022
+> [Issue](https://github.com/ReisG/Lifor/issues/17) about this
 
-There is an idea to make Lifor an ecosystem (web service), where you can see not only your own activities but your friend's activities too.\
+There is an [idea](https://github.com/ReisG/Lifor/issues/17) to make Lifor an ecosystem (web service), where you can see not only your own activities but your friend's activities too.\
 Friends would be able to browse your activities for this current date so there will be better way to cooperate to hang out together.\
 Also there will be a way to make "together activities" in your friend group.\
 I see it like Android app, but you will be able to enter your account with web browser.
