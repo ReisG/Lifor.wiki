@@ -1,4 +1,6 @@
 ## Moving to Flutter framework (Dart)
+> April 14, 2022
+
 Because of the [idea](lifor-as-web-application) to make Lifor a web application, we need to change framework to simplify development.\
 So we are moving to Flutter framefork:
 - It's powerful. We can build more beautiful interface than on Kivy.
@@ -9,14 +11,20 @@ We are going to use Flutter to make app for an Android and iOS.\
 It's planed to make Lifor a web application.
 
 
+
 ## Lifor as web application
+> April 3, 2022
+
 There is an idea to make Lifor an ecosystem (web service), where you can see not only your own activities but your friend's activities too.\
 Friends would be able to browse your activities for this current date so there will be better way to cooperate to hang out together.\
 Also there will be a way to make "together activities" in your friend group.\
 I see it like Android app, but you will be able to enter your account with web browser.
 
 
+
 ## Choosing Kivy framework
+> February 26, 2022
+
 We decided to choose Kivy framework work because:
 - It's uses Python. So we don't need to learn new language
 - It's fast to learn. (Again 'cause of Python)
