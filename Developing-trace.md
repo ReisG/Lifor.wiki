@@ -2,7 +2,7 @@
 > April 14, 2022\
 > [Issue](https://github.com/ReisG/Lifor/issues/16) about this
 
-Because of the [idea](lifor-as-web-application) to make Lifor a web application, we need to change framework to simplify development.\
+Because of the [idea](./lifor-as-web-application) to make Lifor a web application, we need to change framework to simplify development.\
 So we are moving to Flutter framefork:
 - It's powerful. We can build more beautiful interface than on Kivy.
 - It's cross-platform. We can use our code not only on Windows, but on Linux, MacOs, Android and iOS.
