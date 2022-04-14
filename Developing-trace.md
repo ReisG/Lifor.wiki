@@ -14,7 +14,7 @@ It's planed to make Lifor a web application.
 
 
 ## Lifor as web application
-> April 3, 2022
+> April 3, 2022\
 > [Issue](https://github.com/ReisG/Lifor/issues/17) about this
 
 There is an [idea](https://github.com/ReisG/Lifor/issues/17) to make Lifor an ecosystem (web service), where you can see not only your own activities but your friend's activities too.\
