@@ -1,5 +1,6 @@
 ## Moving to Flutter framework (Dart)
-> April 14, 2022
+> April 14, 2022\
+> [Issue](https://github.com/ReisG/Lifor/issues/16) about this
 
 Because of the [idea](lifor-as-web-application) to make Lifor a web application, we need to change framework to simplify development.\
 So we are moving to Flutter framefork:
