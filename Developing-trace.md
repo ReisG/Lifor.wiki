@@ -8,6 +8,13 @@ We are going to use Flutter to make app for an Android and iOS.\
 It's planed to make Lifor a web application.
 
 
+## Lifor as web application
+There is an idea to make Lifor an ecosystem (web service), where you can see not only your own activities but your friend's activities too.\
+Friends would be able to browse your activities for this current date so there will be better way to cooperate to hang out together.\
+Also there will be a way to make "together activities" in your friend group.\
+I see it like Android app, but you will be able to enter your account with web browser.
+
+
 ## Choosing Kivy framework
 We decided to choose Kivy framework work because:
 - It's uses Python. So we don't need to learn new language
