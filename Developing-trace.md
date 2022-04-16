@@ -1,4 +1,4 @@
-## Lifor suggestion (Idea)
+## Lifor suggestions (Idea)
 > April 16, 2022
 
 What if Lifor will suggest user some activities on his free time (or probably suggest him to skip some activities to do something else).\
@@ -6,6 +6,7 @@ It will make suggestions based on what he likes or probably to make him try some
 For example, you have free time on Sunday and it suggests you a what movie to watch, or what concert to go, or some kind of event on the street you can take part in.\
 It will try to add some color in your life, will make you move.\
 Probable prase Lifor ca say: Shall we change your plans?
+
 
 
 ## Moving to Flutter framework (Dart)
