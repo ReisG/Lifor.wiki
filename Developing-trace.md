@@ -1,3 +1,9 @@
+## Lifor backend (Here Java comes)
+> June 6, 2022
+
+We decided to move our app to web so everyone from everywhere can reach his activities not only from his smartphone but using web browser on his PC too. To make it work in 'cloud' we chose to use Java to power our server.
+
+
 ## Lifor suggestions (Idea)
 > April 16, 2022
 
