@@ -17,6 +17,36 @@ They both can have this app to have their activities sheduled all in one place. 
 
 In future (when we add activity recommendations and together activity) our audience will grow and will not be limited on only students and teachers.
 
+## Planned features
+### Planning your own activities
+
+### Together activities
+Lifor will make an ecosystem (web service), where you can see not only your own activities but your friend's activities too.
+Friends would be able to browse your activities for this current date so there will be better way to cooperate to hang out together.
+
+Also there will be a way to make **together activities** in your friend group. **Togerther activities** is activities that you and your friends (of family) planned to do together. They would be able to be created at friends groups so everybody in this group can participate in.
+
+### Lifor event suggestion
+What if Lifor will suggest user some activities on his free time (or probably suggest his to skip some activities to do something else).
+It will make suggestions based on what he likes or probably to make him try something new. It will make you cooperate with you friends and family or make new meeting.
+
+For example, you have free time on Sunday and it suggests you a what movie to watch, or what consert to go, or some kind of event on the street you can take part in.
+It will try to add some color in your life, will make you move out of your box.
+
+That will be also a good way for companies to place an advertisement in. Their AD would be able to be shown to patentional customer based on his preferences.
+
+### Run app from anywhere
+We plan to make Lifor a multiplatform application. You will be able to track and edit your activities from anywhere.
+
+We plan to make it run on:
+
+- Windows
+- Linux
+- Andriod
+- IOS
+- Web browsers (web app)
+
+
 ## What devises would it work on?
 We plan to make Lifor as an Android application powered with Python (Kivy framework). We plan to give it a beautiful graphical interface.\
 Now, to make main mechanism work properly, we are making a console version for Windows, Linux and MacOs with Python installed.
