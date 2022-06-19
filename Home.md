@@ -61,6 +61,7 @@ We plan to make it run on:
 - ### [Calendar](https://www.calendar.com/)
 - ### [Fantastical 2](https://flexibits.com/fantastical)
 - ### [Apple Calendar](https://support.apple.com/guide/icloud/use-calendar-on-icloudcom-mmd67283e4/icloud)
+- ### [Todoist](https://todoist.com/)
 
 ## Our team
 1. [ReisG](https://github.com/ReisG)
