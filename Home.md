@@ -18,10 +18,10 @@ They both can have this app to have their activities sheduled all in one place. 
 In future (when we add activity recommendations and together activity) our audience will grow and will not be limited on only students and teachers.
 
 ## Planned features
-+ ### Planning your own activities
++ ### Plan your own activities
 Add your events you need to track in app so Lifor can help you remember and optimaze your work.
 
-+ ### Don't repeat your activities - Lifor will do it for you
++ ### Don't create routine events every time - Lifor will do it for you
 If you shedule you classes so they doesn't change in time there is no need to add in in app several times. Do it once and Lifor will make it repeat when you need it. Optimaze your routine activities.
 
 + ### Tracking activities starting and ending time
