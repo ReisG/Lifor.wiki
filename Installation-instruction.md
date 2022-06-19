@@ -66,3 +66,21 @@ for i in range(7):
 3. Follow instructions.
 
 Now you can run app with `main.py` file.
+
+
+## Data format (.shdl data format)
+Data is stored in `Lifor/.data` folder in files with `.shdl` extension.
+
+Data stores according to format:
+```
+EventName1$#$StartTime$#$EndTime
+```
+
+You have to enter time in seconds (from begining of day)\
+Example:
+```
+Math classes$#$28800$#$30600       // 8:00 - 8:30
+English classes$#$30600$#$32400    // 8:30 - 9:00
+...
+```
+
