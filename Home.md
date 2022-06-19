@@ -53,11 +53,6 @@ We plan to make it run on:
 - IOS
 - Web browsers (web app)
 
-## What devises would it work on?
-We plan to make Lifor as an Android application powered with Python (Kivy framework). We plan to give it a beautiful graphical interface.\
-Now, to make main mechanism work properly, we are making a console version for Windows, Linux and MacOs with Python installed.
-
-
 ## Our team
 1. [ReisG](https://github.com/ReisG)
 2. [fresh-ops](https://github.com/fresh-ops)
