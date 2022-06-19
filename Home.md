@@ -15,6 +15,8 @@ Students need to remember what subjects they have at certain day, when each of t
 
 They both can have this app to have their activities sheduled all in one place. We expect that this audience expect very simple interface that they can learn very fast. It might be helpful for them to introduce app features when they start it at first time. Otherwise they won't use it.
 
+In future (when we add activity recommendations and together activity) our audience will grow and will not be limited on only students and teachers.
+
 ## What devises would it work on?
 We plan to make Lifor as an Android application powered with Python (Kivy framework). We plan to give it a beautiful graphical interface.\
 Now, to make main mechanism work properly, we are making a console version for Windows, Linux and MacOs with Python installed.
