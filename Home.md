@@ -8,6 +8,12 @@ Basically, that is your daily schedule that would inform you:
 
 You don't have to count time by yourself anymore. Lifor will count time for you.
 
+## Target auditory
+Our base auditory we see as students and teachers who must remember several things and activities they must accomplish.
+For example, teacher must remember classroom where he (or she) must give a lecture in.
+Students need to remember what subjects they have at certain day, when each of them starts and ends. That might be helpful for them if someone helped them.
+
+They both can have this app to have their activities sheduled all in one place. We expect that this audience expect very simple interface that they can learn very fast. It might be helpful for them to introduce app features when they start it at first time. Otherwise they won't use it.
 
 ## What devises would it work on?
 We plan to make Lifor as an Android application powered with Python (Kivy framework). We plan to give it a beautiful graphical interface.\
