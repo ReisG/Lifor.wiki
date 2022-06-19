@@ -19,6 +19,13 @@ In future (when we add activity recommendations and together activity) our audie
 
 ## Planned features
 ### Planning your own activities
+Add your events you need to track in app so Lifor can help you remember and optimaze your work.
+
+### Don't repeat your activities - Lifor will do it for you
+If you shedule you classes so they doesn't change in time there is no need to add in in app several times. Do it once and Lifor will make it repeat when you need it. Optimaze your routine activities.
+
+### Tracking activities starting and ending time
+The main feature our service provides. That will help you to track when your activities starts and ends (accurate to the second). That will make your life a little bit sheduled and organized.
 
 ### Together activities
 Lifor will make an ecosystem (web service), where you can see not only your own activities but your friend's activities too.
@@ -45,7 +52,6 @@ We plan to make it run on:
 - Andriod
 - IOS
 - Web browsers (web app)
-
 
 ## What devises would it work on?
 We plan to make Lifor as an Android application powered with Python (Kivy framework). We plan to give it a beautiful graphical interface.\
