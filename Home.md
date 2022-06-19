@@ -53,6 +53,8 @@ We plan to make it run on:
 - IOS
 - Web browsers (web app)
 
+## Main competitors
+
 ## Our team
 1. [ReisG](https://github.com/ReisG)
 2. [fresh-ops](https://github.com/fresh-ops)
