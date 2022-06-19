@@ -18,22 +18,22 @@ They both can have this app to have their activities sheduled all in one place. 
 In future (when we add activity recommendations and together activity) our audience will grow and will not be limited on only students and teachers.
 
 ## Planned features
-1. ### Planning your own activities
++ ### Planning your own activities
 Add your events you need to track in app so Lifor can help you remember and optimaze your work.
 
-2. ### Don't repeat your activities - Lifor will do it for you
++ ### Don't repeat your activities - Lifor will do it for you
 If you shedule you classes so they doesn't change in time there is no need to add in in app several times. Do it once and Lifor will make it repeat when you need it. Optimaze your routine activities.
 
-3. ### Tracking activities starting and ending time
++ ### Tracking activities starting and ending time
 The main feature our service provides. That will help you to track when your activities starts and ends (accurate to the second). That will make your life a little bit sheduled and organized.
 
-4. ### Together activities
++ ### Together activities
 Lifor will make an ecosystem (web service), where you can see not only your own activities but your friend's activities too.
 Friends would be able to browse your activities for this current date so there will be better way to cooperate to hang out together.
 
 Also there will be a way to make **together activities** in your friend group. **Togerther activities** is activities that you and your friends (of family) planned to do together. They would be able to be created at friends groups so everybody in this group can participate in.
 
-4. ### Lifor event suggestion
++ ### Lifor event suggestion
 What if Lifor will suggest user some activities on his free time (or probably suggest his to skip some activities to do something else).
 It will make suggestions based on what he likes or probably to make him try something new. It will make you cooperate with you friends and family or make new meeting.
 
@@ -42,7 +42,7 @@ It will try to add some color in your life, will make you move out of your box.
 
 That will be also a good way for companies to place an advertisement in. Their AD would be able to be shown to patentional customer based on his preferences.
 
-5. ### Run app from anywhere
++ ### Run app from anywhere
 We plan to make Lifor a multiplatform application. You will be able to track and edit your activities from anywhere.
 
 We plan to make it run on:
