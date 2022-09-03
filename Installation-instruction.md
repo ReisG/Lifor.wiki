@@ -68,7 +68,8 @@ for i in range(7):
 Now you can run app with `main.py` file.
 
 
-## Data format (.shdl data format)
+## Developer notes
+### Data format (.shdl data format)
 Data is stored in `Lifor/.data` folder in files with `.shdl` extension.
 
 Data stores according to format:
